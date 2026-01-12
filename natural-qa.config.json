@@ -1,0 +1,25 @@
+
+{
+  "engine": "stagehand",
+  "llm": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "apiKeyEnv": "OPENAI_API_KEY"
+  },
+  "execution": {
+    "parallelism": "max",
+    "browserReuse": false,
+    "timeoutMs": 60000
+  },
+  "assertions": {
+    "aiSemantic": false
+  },
+  "cache": {
+    "enabled": true,
+    "directory": ".natural-qa/cache"
+  },
+  "report": {
+    "type": "html",
+    "outputDir": ".natural-qa/report"
+  }
+}
